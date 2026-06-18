@@ -1,36 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Fathin Anime List
+<img width="1896" height="1017" alt="image" src="https://github.com/user-attachments/assets/412dfec1-2139-496a-967b-f86c0431976c" />
 
-## Getting Started
+Discover your next favorite anime.
 
-First, run the development server:
+Fathin Anime List is an anime information website where you can search and explore thousands of anime titles with detailed information, ratings, genres, and more.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Built for anime fans who just want to quickly find information without unnecessary clutter.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Features
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- Search anime by title
+- View detailed anime information
+- Browse genres and categories
+- Discover popular and highly rated anime
+- Clean and responsive interface
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## About
 
-## Learn More
+Finding information about anime should be simple.
 
-To learn more about Next.js, take a look at the following resources:
+Fathin Anime List helps users explore anime titles, discover new series, and learn more about their favorite shows in one place.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Whether you're looking for a classic series or the latest seasonal anime, Fathin Anime List makes it easy to find what you're searching for. Anime information sites commonly provide details such as ratings, genres, studios, and airing status to help fans discover new series and keep track of favorites. :contentReference[oaicite:0]{index=0}
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Website
 
-## Deploy on Vercel
+https://fanimelist.vercel.app/
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Repository
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+https://github.com/MFathinHalim/Fathin-Anime-List
+
+## License
+
+MIT
